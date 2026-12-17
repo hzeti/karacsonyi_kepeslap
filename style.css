@@ -1,0 +1,179 @@
+/*.ag {
+    background-color: transparent;
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(6, 165, 1, 0.969);
+    transition: border-bottom 0.5s ease-in-out;
+    animation: animacio_neve 2s alternate-reverse;
+}
+
+.ag:hover {
+    border-bottom: 60px solid rgba(6, 72, 4, 0.969);
+}
+
+.torzs {
+    background-color: rgb(151, 32, 32);
+    width: 20px;
+    height: 25px;
+    /*margin: auto;*//*
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.karacsonyfa {
+    width: 120px;
+    position: relative;
+}*/
+
+@keyframes animacio_neve {
+    0%, 100% {
+        border-bottom: 60px solid rgba(6, 165, 1, 0.969);        
+    }
+
+    50% {
+        border-bottom: 60px solid rgba(6, 72, 4, 0.969);
+        transform: translateX(10px);
+    }
+
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background: radial-gradient(
+        ellipse at top,
+        #285943 0%,
+        #1d8871 65%
+    );
+
+    background-size: 200% 200%;
+    animation: szephatter 8s ease-in-out infinite alternate;
+}
+
+@keyframes szephatter {
+    from {
+        background-position: 0% 0%;
+    }
+
+    to {
+        background-position: 100% 100%;
+    }
+}
+
+@keyframes szephatter1 {
+    0%, 100% {
+        color: white;
+    }
+
+    50% {
+        color: red;
+    }
+}
+
+.ag {
+    background-color: transparent;
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(6, 165, 1, 0.969);
+    transition: border-bottom 0.5s ease-in-out;
+    animation: animacio_neve 2s alternate-reverse;
+}
+
+.ag:hover {
+    border-bottom: 60px solid rgba(6, 72, 4, 0.969);
+}
+
+.ag1 {
+    background-color: transparent;
+    width: 0px;
+    height: 0px;
+    border-left: 70px solid transparent;
+    border-right: 70px solid transparent;
+    border-bottom: 70px solid rgba(6, 165, 1, 0.969);
+    transition: border-bottom 0.5s ease-in-out;
+    animation: animacio_neve 2s infinite alternate;
+}
+
+.ag1:hover {
+    border-bottom: 60px solid rgba(6, 72, 4, 0.969);
+}
+
+.torzs {
+    background-color: rgb(151, 32, 32);
+    width: 20px;
+    height: 25px;
+    /*margin: auto;*/
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.karacsonyfa {
+    width: 120px;
+    position: relative;
+    margin: auto;
+    margin-top: 5%;
+}
+
+.ag + .ag {
+    margin-top: -25px;
+}
+
+h1 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#BoldogKaracsonytSzoveg {
+    color: white;
+
+    animation: mozog 2s ease-in-out infinite alternate, szephatter1 1s ease-in-out infinite alternate;
+
+
+}
+
+@keyframes mozog {
+    0%, 100% {     
+        transform: translateX(-10px);  
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+
+}
+
+
+.karacsonyfa .ag:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.karacsonyfa .ag:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+
+.karacsonyfa .ag:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+
+.karacsonyfa .ag1 {
+    animation-delay: 0.9s;
+}
